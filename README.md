@@ -6,6 +6,10 @@ A personal Chrome extension for reading German pages.
 - Resting the pointer on any word opens a card with its article, level, case, meaning and a speaker button.
 - **Meaning in this sentence** asks Claude Code on this Mac about the word in its context.
 
+![Germanex on a German website, with the card for "der Arbeitsmarkt" open](docs/real-page.png)
+
+![Germanex on a test page, with the card for "die Tasche" open](docs/test-page.png)
+
 ## Install
 
 1. In Terminal, from this folder: `./install.sh`. It downloads the grammar model once (about 240 MB on disk).
