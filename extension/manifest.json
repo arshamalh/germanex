@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "Germanex",
+  "version": "1.0.0",
+  "description": "Underlines accusative and dative nouns on German pages and explains any word on hover.",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA41gjA+QdvXWd+lolaHowNL6BfX2hmhOOSUryCnOHcUKw9BjYKWJMN51QwHGUNpV4HgSKY2ajcQOLjYMRCsucsok6vRAgrZyAIboiSADq95Fzc0r/Dl2H4K60peOHotXjpaGT3aORM1yH8Y61arhkazgtpTjoEd0UbYnW/E/amfK+ajQykJV4zx5Jz5VkNqWsuGGJwxwzP3WbW1snkEcrpstDLVfIc1Ih8c2IO5U1ukGscW7otKoLMeZjTLSCJCyYG9K7K9+rN7PHMVOVrVs//rkP6HSa+pPBO0WbWk2V2RDsBsC+6WIoKFHZhlNvtiWuhncRsFXn/8TW+Pp0EeWDwwIDAQAB",
+  "minimum_chrome_version": "128",
+  "permissions": ["nativeMessaging", "storage", "tts"],
+  "background": { "service_worker": "background.js" },
+  "content_scripts": [
+    {
+      "matches": ["http://*/*", "https://*/*", "file:///*"],
+      "js": ["scanner.js", "card.js", "content.js"],
+      "css": ["highlights.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": { "default_popup": "popup.html", "default_title": "Germanex" },
+  "icons": { "16": "icons/16.png", "32": "icons/32.png", "48": "icons/48.png", "128": "icons/128.png" }
+}

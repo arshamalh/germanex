@@ -1,0 +1,14 @@
+/* Change the line colours here. card.js and popup.html use the same two values. */
+::highlight(germanex-acc) {
+  text-decoration: underline 2.5px #f5b800;
+  text-decoration-skip-ink: none;
+  text-underline-offset: 0.22em;
+}
+::highlight(germanex-dat) {
+  text-decoration: underline 2.5px #8b5cf6;
+  text-decoration-skip-ink: none;
+  text-underline-offset: 0.22em;
+}
+::highlight(germanex-hover) {
+  background-color: rgba(96, 140, 230, 0.28);
+}

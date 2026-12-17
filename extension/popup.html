@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <style>
+      body {
+        width: 270px; margin: 0; padding: 18px; background: #141a2e; color: #eef1fa;
+        font: 500 14px/1.45 -apple-system, BlinkMacSystemFont, sans-serif;
+      }
+      label { display: flex; justify-content: space-between; align-items: center; gap: 12px; cursor: pointer; }
+      label b { display: block; font-size: 15px; }
+      small { color: #a3acc8; font-size: 12.5px; overflow-wrap: anywhere; }
+      input { appearance: none; flex: none; width: 40px; height: 24px; margin: 0; border-radius: 99px; background: #39425f; position: relative; cursor: pointer; }
+      input::after { content: ""; position: absolute; inset: 3px auto auto 3px; width: 18px; height: 18px; border-radius: 50%; background: #fff; }
+      input:checked { background: #3f7be0; }
+      input:checked::after { left: 19px; }
+      input:disabled { opacity: .4; cursor: default; }
+      input:focus-visible { outline: 2px solid #7aa2f7; outline-offset: 2px; }
+      ul { list-style: none; display: flex; gap: 20px; margin: 16px 0; padding: 0; }
+      .acc, .dat { padding-bottom: 2px; border-bottom: 3px solid #f5b800; }
+      .dat { border-color: #8b5cf6; }
+      #helper { margin: 0; color: #a3acc8; font-size: 12.5px; }
+      #helper.bad { color: #ffb4a8; }
+    </style>
+  </head>
+  <body>
+    <label>
+      <span><b>On for this site</b><small id="site"></small></span>
+      <input type="checkbox" id="on" role="switch" disabled />
+    </label>
+    <ul>
+      <li><span class="acc">Accusative</span></li>
+      <li><span class="dat">Dative</span></li>
+    </ul>
+    <p id="helper">Checking the helper…</p>
+    <script src="popup.js"></script>
+  </body>
+</html>
